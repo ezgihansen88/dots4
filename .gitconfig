@@ -1,0 +1,6 @@
+[user]
+	name = Ezgi Hansen
+	email = ezgihansen88@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
